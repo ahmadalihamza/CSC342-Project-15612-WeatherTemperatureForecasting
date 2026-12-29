@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+dataset/jena_climate_2009_2016.csv
+dataset/jena_climate_2009_2016.zip
+.DS_Store

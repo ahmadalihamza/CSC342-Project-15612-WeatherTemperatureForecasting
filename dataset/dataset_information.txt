@@ -1,0 +1,8 @@
+Jena Climate 2009–2016 — Max Planck Institute for Biogeochemistry weather station, Jena, Germany.
+Instructor-suggested listing: https://www.kaggle.com/datasets/mnassrib/jena-climate
+Actual download: https://storage.googleapis.com/tensorflow/tf-keras-datasets/jena_climate_2009_2016.csv.zip
+The training script downloads the CSV from the TensorFlow example archive (or accepts --data pointing to that CSV).
+Reference example: https://www.tensorflow.org/tutorials/structured_data/time_series
+The included hourly_weather.csv.gz is the derived feature table used by the app, with provenance in dataset_stats.json.
+Columns: timestamp, temperature °C, pressure mbar, relative humidity %, wind m/s, hour sine/cosine, observed_temperature, and split.
+Raw data is not duplicated in the submission ZIP. No personal data. Retain original dataset attribution; inspect source licensing before separate redistribution.

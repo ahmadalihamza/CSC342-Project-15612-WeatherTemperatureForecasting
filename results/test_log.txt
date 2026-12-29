@@ -1,0 +1,16 @@
+test_chronological_partition (test_forecast.ForecastTest.test_chronological_partition) ... ok
+test_metrics (test_forecast.ForecastTest.test_metrics) ... ok
+test_missing_columns (test_forecast.ForecastTest.test_missing_columns) ... ok
+test_model_matches_stored_heldout_inference (test_forecast.ForecastTest.test_model_matches_stored_heldout_inference) ... ok
+test_non_numeric (test_forecast.ForecastTest.test_non_numeric) ... ok
+test_out_of_range (test_forecast.ForecastTest.test_out_of_range) ... ok
+test_scaler_fit_training_only (test_forecast.ForecastTest.test_scaler_fit_training_only) ... ok
+test_short (test_forecast.ForecastTest.test_short) ... ok
+test_spacing (test_forecast.ForecastTest.test_spacing) ... ok
+test_unsorted (test_forecast.ForecastTest.test_unsorted) ... ok
+test_valid (test_forecast.ForecastTest.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.362s
+
+OK

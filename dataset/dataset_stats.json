@@ -1,0 +1,33 @@
+{
+  "raw_rows": 420551,
+  "raw_columns": 15,
+  "duplicate_timestamps_removed": 327,
+  "invalid_wind_values": 18,
+  "hourly_rows": 70128,
+  "missing_hourly_temperature": 88,
+  "missing_hourly_wind": 91,
+  "start": "2009-01-01 01:00:00",
+  "end": "2017-01-01 00:00:00",
+  "split_boundaries": {
+    "train_end": "2014-08-08 09:00:00",
+    "validation_start": "2014-08-08 10:00:00",
+    "validation_end": "2015-10-20 16:00:00",
+    "test_start": "2015-10-20 17:00:00"
+  },
+  "window": 24,
+  "features": [
+    "temperature",
+    "pressure",
+    "humidity",
+    "wind",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "sequence_counts": {
+    "train": 49065,
+    "validation": 10480,
+    "test": 10423
+  },
+  "source_sha256": "9626d3964f7afb3fa94b6f3d3a0e92fe96e4a4477c31ed9875cc64d6717c129f",
+  "scaler_fit_rows": 49089
+}

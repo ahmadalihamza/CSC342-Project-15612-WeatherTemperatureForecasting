@@ -1,0 +1,7 @@
+PASS: Overview
+PASS: Forecast Studio
+PASS: Dataset Explorer
+PASS: Model Performance
+PASS: Architecture
+PASS: CSV upload inference
+PASS: invalid CSV validation
