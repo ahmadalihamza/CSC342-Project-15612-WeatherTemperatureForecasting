@@ -1,8 +1,15 @@
-tensorflow-cpu==2.18.1
-streamlit==1.45.1
-plotly==6.1.2
-numpy==2.0.2
-pandas==2.2.3
+# Original reproducibility pins (Python 3.12)
+tensorflow-cpu==2.18.1 ; python_version < "3.13"
+streamlit==1.45.1 ; python_version < "3.13"
+plotly==6.1.2 ; python_version < "3.13"
+numpy==2.0.2 ; python_version < "3.13"
+pandas==2.2.3 ; python_version < "3.13"
+# Compatible wheels for Streamlit's newer Python runtimes
+tensorflow-cpu==2.22.1 ; python_version >= "3.13"
+streamlit==1.69.0 ; python_version >= "3.13"
+plotly==6.9.0 ; python_version >= "3.13"
+numpy==2.3.5 ; python_version >= "3.13"
+pandas==2.3.3 ; python_version >= "3.13"
 scikit-learn==1.8.0
 matplotlib==3.10.8
 keras==3.16.0
